@@ -227,4 +227,4 @@ R10T/
 
 ---
 
-*Built as a portfolio project targeting gameplay and systems engineering roles. Inspired by the autobattler genre.*
+*Built as a portfolio project targeting gameplay and systems design and engineering roles. Inspired by the autobattler genre.*
